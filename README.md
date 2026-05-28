@@ -27,10 +27,3 @@ Aplikasi ini dikembangkan secara eksklusif oleh **Kelompok 6** untuk memenuhi pr
 * **Data Management:** Pandas DataFrame (Dataset Pariwisata Nusantara)
 
 ---
-
-## 🚀 Cara Menjalankan Proyek (Getting Started)
-
-### 1. Kloning Repositori
-```bash
-git clone [https://github.com/username-kamu/travnesia.git](https://github.com/username-kamu/travnesia.git)
-cd travnesia
